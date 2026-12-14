@@ -18,6 +18,15 @@ Entry for the make.fun bounty [The Product Photo Prompt Formula](https://make.fu
 4. **Specific, photographable example** — the amber serum bottle resolves every slot with the same values, including the hard cases: glass reflections and glare are explicitly banned, and the contact shadow grounds it.
 5. **Plain and paste-ready** — compact plain text a seller can paste into an image tool today; length is spent on locked decisions, not decoration.
 
+## Why a remake
+
+The first entry ranked 75 of 5521 in round 1, outside the top 10. It left
+white balance, edge separation, shadow placement and exact framing to the
+image model's guesswork. This remake spends its word budget on those four
+decisions — 5500K, rear rim light, a single contact shadow, 80% framing
+with 10% margins — and proves them on amber glass, where glare and stray
+reflections usually ruin a listing photo.
+
 ## Run
 
 ```sh

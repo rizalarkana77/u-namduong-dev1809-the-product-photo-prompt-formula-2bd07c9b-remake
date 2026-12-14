@@ -11,6 +11,12 @@ const entry = [
   "Swap only [PRODUCT]; slots locked.",
 ].join("\n");
 
+// Remake notes: this version locks the decisions the first entry left loose —
+// 5500K white balance, a rear rim light so pale products keep their edges,
+// one contact shadow to ground the object, and explicit 80% framing with
+// 10% margins instead of a vague fill fraction. The example deliberately
+// uses amber glass, the hardest case for glare and reflections.
+//
 // Gate validation: 1-780 characters, non-whitespace, under 120 words,
 // every photographic slot locked in the template.
 const chars = [...entry].length;
